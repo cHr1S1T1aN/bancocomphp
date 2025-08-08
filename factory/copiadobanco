@@ -1,0 +1,17 @@
+create database bdpicanha;
+  use bdpicanha;
+  create table tbcliente(
+  cod int primary key auto_increment,
+  nome varchar(90),
+  idade int,
+  email varchar(90)
+  );
+
+
+1- mysql -u aluno -p
+senha: aluno
+2-show databases;
+3-use bdpincanha;
+4-show tables;
+5-desc tbcliente;
+
